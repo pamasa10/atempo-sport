@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    @apply bg-[#F0F9FF] text-slate-800;
+  }
+}
+
+@layer components {
+  .theme-card {
+    @apply bg-white rounded-[32px] shadow-sm border border-slate-100;
+  }
+  
+  .theme-heading {
+    @apply text-indigo-950 font-black uppercase tracking-tight italic;
+  }
+  
+  .metric-badge {
+    @apply px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest;
+  }
+}
+
+/* Custom chart styling */
+.recharts-cartesian-grid-horizontal line {
+  stroke: #e2e8f0;
+}
+
+.recharts-cartesian-axis-line {
+  display: none;
+}
+
+/* Custom print styles to show only the report sheet */
+@media print {
+  body {
+    background: white !important;
+  }
+
+  body * {
+    visibility: hidden;
+  }
+
+  #informe-printable, #informe-printable * {
+    visibility: visible;
+  }
+
+  .no-print, .no-print * {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .app-navigation,
+  .navigation-bar,
+  .interactive-nav,
+  button,
+  button * {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  #informe-printable {
+    position: absolute;
+    left: 0;
+    top: 0;
+    display: block !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+
+  #printable-report, #printable-report * {
+    visibility: visible;
+  }
+  #printable-report {
+    width: 100%;
+    background-color: white;
+  }
+}

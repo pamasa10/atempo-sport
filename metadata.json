@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: Remix: Remix: PeakPerformance PHV",
+  "description": "Una herramienta profesional de ciencias del deporte para predecir el Pico de Velocidad de Crecimiento (PHV) y optimizar el entrenamiento juvenil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
